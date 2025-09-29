@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "libft.h": "c",
+        "limits.h": "c",
+        "stdint.h": "c",
+        "unistd.h": "c"
+    }
+}
