@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strcmp.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jinliang <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: jinliang <jinliang@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/07 18:14:37 by jinliang          #+#    #+#             */
-/*   Updated: 2025/08/07 18:15:21 by jinliang         ###   ########.fr       */
+/*   Updated: 2026/08/02 20:48:21 by jinliang         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	ft_strcmp(const char *s1, const char *s2)
 {
-	int n;
+	int	n;
 
 	n = 0;
 	while (s1[n] && s2[n] && s1[n] == s2[n])
