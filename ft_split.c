@@ -6,13 +6,13 @@
 /*   By: jinliang <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/05/12 15:26:04 by jinliang          #+#    #+#             */
-/*   Updated: 2025/05/13 13:57:31 by jinliang         ###   ########.fr       */
+/*   Updated: 2025/08/05 15:58:54 by jinliang         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static size_t	count_words(const char *s, char c)
+size_t	count_words(const char *s, char c)
 {
 	size_t	count;
 	int		in_word;

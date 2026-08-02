@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jinliang <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: jinliang <jinliang@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/04/28 16:35:58 by jinliang          #+#    #+#             */
-/*   Updated: 2025/05/12 17:54:43 by jinliang         ###   ########.fr       */
+/*   Updated: 2026/08/02 20:45:34 by jinliang         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,11 @@
 # include <stdint.h>
 # include <stdlib.h>
 # include <limits.h>
+# include <stdarg.h>
+
+# ifndef BUFFER_SIZE
+#  define BUFFER_SIZE 16
+# endif
 
 typedef struct s_list
 {
@@ -42,10 +47,12 @@ int		ft_tolower(int c);
 char	*ft_strchr(const char *s, int c);
 char	*ft_strrchr(const char *s, int c);
 char	*ft_strnstr(const char *haystack, const char *needle, size_t len);
+int		ft_strcmp(const char *s1, const char *s2);
 int		ft_strncmp(const char *s1, const char *s2, size_t n);
 void	*ft_memchr(const void *s, int c, size_t n);
 int		ft_memcmp(const void *s1, const void *s2, size_t n);
 int		ft_atoi(const char *str);
+long	ft_atol(const char *s);
 void	*ft_calloc(size_t number, size_t size);
 char	*ft_strdup(const char *s);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
@@ -68,5 +75,25 @@ void	ft_lstdelone(t_list *lst, void (*del)(void *));
 void	ft_lstclear(t_list **lst, void (*del)(void *));
 void	ft_lstiter(t_list *lst, void (*f)(void *));
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
+size_t	count_words(const char *s, char c);
+char	*get_next_line(int fd);
+int		ft_printf(const char *format, ...);
+int		print_conversion(char specifier, va_list args);
+int		print_char(char c);
+int		print_str(char *s);
+int		print_int(int n);
+int		print_unsigned(unsigned int n);
+int		print_hex(unsigned int n, int uppercase);
+int		print_ptr(void *ptr);
+int		print_percent(void);
+char	*ft_itoa_base(int n, int base);
+char	*ft_utoa_base(unsigned long n, int base, int uppercase);
+int		ft_abs(int n);
+int		ft_min(int a, int b);
+int		ft_max(int a, int b);
+void	ft_putchar(char c);
+void	ft_putnbr(int nb);
+double	ft_atof(const char *str);
+int		ft_isspace(int c);
 
 #endif

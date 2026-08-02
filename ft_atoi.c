@@ -6,7 +6,7 @@
 /*   By: jinliang <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/04/28 15:23:58 by jinliang          #+#    #+#             */
-/*   Updated: 2025/04/28 15:34:38 by jinliang         ###   ########.fr       */
+/*   Updated: 2025/08/07 16:16:59 by jinliang         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,11 +36,3 @@ int	ft_atoi(const char *str)
 	}
 	return (res * sign);
 }
-/*
-#include <stdio.h>
-int	main(void)
-{
-	char    str[] = " ----+--+1234ab567";
-	printf("%d", ft_atoi(str));
-	return (0);
-}*/
